@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "es2022", 
+    "module": "es6",  
+    "rootDir": "./src", 
+    "sourceMap": true,
+    "lib": ["es2018","dom","dom.Iterable","scripthost"],
+    "allowJs":false,
+    "outDir": "./",
+    "strict": true, 
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": true,
+    "strictNullChecks": false,
+    "strictFunctionTypes": false,
+    "strictPropertyInitialization": false,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": false,
+    "noImplicitReturns": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}

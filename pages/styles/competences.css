@@ -1,0 +1,115 @@
+@font-face {
+    font-family: 'BM Space';
+    src: url("../font/BMSPA___.TTF") format('truetype');
+}
+
+body {
+    font-family: 'BM Space', Arial, sans-serif;
+    background-color: #0099ff;
+    text-align: center;
+    margin: 0;
+    color: rgb(0, 0, 0); /* Ajout pour assurer la lisibilité du texte */
+}
+
+.header {
+    background-color: #0055aa;
+    color: white;
+    padding: 20px;
+    font-size: 24px;
+    border-radius: 15px;
+    width: 50%;
+    margin: 20px auto;
+}
+
+.form-container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #33aaff;
+    border: 2px solid black; /* Pour un style cohérent */
+    border-radius: 10px; /* Optionnel : ajoute un arrondi */
+    padding: 20px; /* Ajout de padding pour l'espacement interne */
+}
+
+.form-row {
+    margin-bottom: 10px;
+    text-align: left; /* Alignement du texte à gauche pour une meilleure lisibilité */
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid black; /* Bordures noires comme dans votre style */
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #ADD8E6; /* Bleu clair */
+    color: #000;
+}
+
+button {
+    background-color: #4CAF50; /* Vert */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #3e8e41;
+}
+
+.results-container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #33aaff;
+    border: 2px solid black; /* Pour un style cohérent */
+    border-radius: 10px; /* Optionnel : ajoute un arrondi */
+    padding: 20px; /* Ajout de padding pour l'espacement interne */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #0055aa;
+    color: white;
+}
+
+/* Style pour les lignes paires du tableau */
+tr:nth-child(even) {
+    background-color: #ADD8E6; /* Bleu clair */
+    color: #000;
+}
+
+.back-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    background-color: #0055aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.back-button:hover {
+    background-color: #003377;
+}

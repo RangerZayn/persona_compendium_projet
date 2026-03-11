@@ -1,0 +1,52 @@
+@font-face {
+    font-family: 'BM Space';
+    src: url("../font/BMSPA___.TTF") format('truetype');
+}
+body {
+    font-family: 'BM Space', Arial, sans-serif;
+    background-color: #0099ff;
+    text-align: center;
+    margin: 0;
+}
+.header {
+    background-color: #0055aa;
+    color: white;
+    padding: 20px;
+    font-size: 24px;
+    border-radius: 15px;
+    width: 50%;
+    margin: 20px auto;
+}
+.table-container {
+    width: 80%;
+    margin: auto;
+    border: 2px solid black;
+    background-color: #33aaff;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #0055aa;
+    color: white;
+}
+.back-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    background-color: #0055aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.back-button:hover {
+    background-color: #003377;
+}

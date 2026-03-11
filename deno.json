@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+      "allowJs": true,
+      "lib": ["dom", "deno.ns", "deno.unstable"],
+      "strict": true
+    },
+    "importMap": "import_map.json",
+    "tasks": {
+      "build": "deno bundle competences/mod.ts dist/competences.js"
+    }
+  }
+  

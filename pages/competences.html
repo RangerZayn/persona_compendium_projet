@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences - Persona 3 Reload</title>
+    <link rel="stylesheet" href="./styles/competences.css">
+</head>
+<body>
+    <div class="header">Competences</div>
+    <div class="form-container">
+        <form id="skill-form">
+            <div class="form-row">
+                <label>Cible :</label>
+                <label><input type="radio" name="target" value="unique" id="radio-unique" checked> Unique</label>
+                <label><input type="radio" name="target" value="multiple" id="radio-multiple"> Multiple</label>
+            </div>
+            <div class="form-row">
+                <label for="skill-type">Type :</label>
+                <select id="skill-type" name="skill-type">
+                    <option value="feu">Feu</option>
+                    <option value="glace">Glace</option>
+                    <option value="foudre">Foudre</option>
+                    <option value="vent">Vent</option>
+                    <option value="lumiere">Lumière</option>
+                    <option value="tenebre">Ténèbres</option>
+                    <option value="soin">Soin</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label for="skill-power">Puissance :</label>
+                <select id="skill-power" name="skill-power">
+                    <option value="leger">Léger</option>
+                    <option value="moyen">Moyen</option>
+                    <option value="lourd">Lourd</option>
+                </select>
+            </div>
+            <button type="submit">Valider</button>
+        </form>
+    </div>
+
+    <div class="results-container">
+        <h2>Resultat</h2>
+        <div id="skill-result">
+            <!-- Le résultat de la compétence sera affiché ici -->
+        </div>
+    </div>
+
+    <a href="../../index.html" class="back-button">Retour</a>
+
+    <script type="module" src="../controleur/competence.js"></script>   
+</body>
+</html>

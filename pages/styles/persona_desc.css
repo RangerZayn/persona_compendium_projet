@@ -1,0 +1,70 @@
+@font-face {
+    font-family: "BM Space";
+    src: url("../../font/BMSPA___.TTF") format("truetype");
+}
+
+/* Styles généraux */
+body {
+    font-family: "BM Space", Arial, sans-serif;
+    background-color: #0072ce;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Conteneur principal */
+.persona-container {
+    text-align: center;
+}
+
+/* Image de la Persona */
+.persona-container img {
+    width: 200px;
+}
+
+/* Titre */
+.persona-container h1 {
+    font-size: 2em;
+}
+
+/* Table des statistiques */
+.stats-table {
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.stats-table th,
+.stats-table td {
+    border: 1px solid white;
+    padding: 10px 20px;
+}
+
+.stats-table th {
+    background-color: #005bb5;
+}
+
+.stats-table td {
+    text-align: center;
+}
+
+/* Description */
+.description {
+    font-family: Arial;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.back-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    background-color: #0055aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.back-button:hover {
+    background-color: #003377;
+}
